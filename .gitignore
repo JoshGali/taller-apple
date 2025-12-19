@@ -1,0 +1,32 @@
+# Dependencias
+/vendor
+/node_modules
+
+# Archivos de entorno
+.env
+.env.*
+auth.json
+
+# Logs y cache
+*.log
+.phpunit.result.cache
+/.phpunit.cache
+/bootstrap/cache/*
+/storage/logs/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/*.key
+
+# Builds
+/public/build
+/public/hot
+/public/storage
+
+# IDEs / SO
+.DS_Store
+Thumbs.db
+/.idea
+/.vscode
+/.fleet
+/.zed

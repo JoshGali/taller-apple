@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard | Taller Apple</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Barra superior -->
+    <header class="topbar">
+        <h2>Taller Apple</h2>
+        <button id="logoutBtn">Cerrar sesión</button>
+    </header>
+
+    <!-- Contenedor principal -->
+    <div class="dashboard-container">
+
+        <!-- Menú lateral -->
+        <aside class="sidebar">
+            <ul>
+                <li>
+                    <a href="#" data-section="inicio">Inicio</a>
+                </li>
+
+                <li>
+                    <a href="#"
+                       data-section="ordenes"
+                       data-role="admin,ventas">
+                       Órdenes
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#"
+                       data-section="nueva-orden"
+                       data-role="admin,ventas">
+                       Nueva Orden
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#"
+                       data-section="clientes"
+                       data-role="admin,ventas">
+                       Clientes
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#"
+                       data-section="piezas"
+                       data-role="admin">
+                       Piezas
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#"
+                       data-section="usuarios"
+                       data-role="admin">
+                       Usuarios
+                    </a>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Contenido -->
+        <main class="content">
+            <h1 id="tituloSeccion">Bienvenido</h1>
+            <div id="contenido">
+                <p>Selecciona una opción del menú.</p>
+            </div>
+        </main>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/config.js"></script>
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>
